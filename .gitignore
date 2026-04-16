@@ -1,2 +1,4 @@
 /node_modules
+/dev
 package-lock.json
+custom-elements.json
